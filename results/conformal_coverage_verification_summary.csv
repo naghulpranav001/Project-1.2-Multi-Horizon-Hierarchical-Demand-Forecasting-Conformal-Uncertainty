@@ -1,0 +1,2 @@
+Evaluation,Store,Fold,Target Coverage (%),Observed Mean Coverage (%),Minimum Horizon Coverage (%),Maximum Horizon Coverage (%),Mean Interval Width,Forecast Horizons,Observations Per Horizon
+Conformal Prediction Coverage,CA_1,3,90.0,94.49585344140937,93.44047228599541,95.47392587733682,4.38324893374534,28,3049

@@ -1,0 +1,6 @@
+model,mean_custom_hierarchical_wrmsse
+Poisson,0.7284071124666
+Tweedie,0.7293280115300975
+L2,0.7597862175537938
+Seasonal Naive,0.9934447201675587
+Croston SBA,1.1376143410704327
